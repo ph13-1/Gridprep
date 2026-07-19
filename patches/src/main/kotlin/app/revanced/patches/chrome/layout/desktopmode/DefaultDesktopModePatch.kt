@@ -7,9 +7,12 @@ import app.revanced.patches.chrome.Chrome
 import com.android.tools.smali.dexlib2.AccessFlags
 
 /**
- * Matches the accessor that returns the global "Request desktop site" default
- * for new tabs. Chrome defaults this to `false` (mobile). Forcing it to `true`
- * makes every new tab load the desktop version of a site.
+ * PLACEHOLDER / UNVERIFIED fingerprint — not confirmed against any real Chrome
+ * APK. This is the most plausible Java-layer target of the bundle, but the string
+ * constant is still a guess. See FEASIBILITY.md.
+ *
+ * Intended to match the accessor that returns the global "Request desktop site"
+ * default for new tabs.
  */
 internal val desktopModeDefaultFingerprint = fingerprint {
     accessFlags(AccessFlags.PUBLIC)

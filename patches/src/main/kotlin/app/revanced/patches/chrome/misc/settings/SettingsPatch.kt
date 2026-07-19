@@ -8,9 +8,12 @@ import app.revanced.patches.chrome.EXTENSION_CLASS_DESCRIPTOR
 import com.android.tools.smali.dexlib2.AccessFlags
 
 /**
- * Matches Chrome's `Application.onCreate`, the earliest point at which a
- * process-wide `Context` is available. We inject the settings-store bootstrap
- * here so every other patch can read user preferences.
+ * PLACEHOLDER / UNVERIFIED fingerprint — not confirmed against any real Chrome
+ * APK. The extension mechanism itself is real; the injection point is a guess.
+ * See FEASIBILITY.md.
+ *
+ * Intended to match Chrome's `Application.onCreate`, the earliest point at which
+ * a process-wide `Context` is available.
  */
 internal val applicationOnCreateFingerprint = fingerprint {
     accessFlags(AccessFlags.PUBLIC)

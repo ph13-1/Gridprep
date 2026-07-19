@@ -7,9 +7,12 @@ import app.revanced.patches.chrome.Chrome
 import com.android.tools.smali.dexlib2.AccessFlags
 
 /**
- * Matches the guard that decides whether UMA/metrics collection is permitted.
- * On stock Chrome this reflects the "Usage & diagnostics" preference; the patch
- * hard-disables it so metrics are never gathered even if the preference is on.
+ * PLACEHOLDER / UNVERIFIED fingerprint — not confirmed against any real Chrome
+ * APK. UMA is substantially native, so a Java-layer patch may not fully disable
+ * collection. See FEASIBILITY.md.
+ *
+ * Intended to match the guard that decides whether UMA/metrics collection is
+ * permitted.
  */
 internal val metricsReportingEnabledFingerprint = fingerprint {
     accessFlags(AccessFlags.PUBLIC, AccessFlags.STATIC)

@@ -12,9 +12,10 @@ import com.android.tools.smali.dexlib2.AccessFlags
  * developer settings are enabled, so command-line flags are normally ignored.
  * The [enableCommandLineFlagsPatch] forces it to `true`.
  *
- * The literal below (`"debug-app"`) is the developer-settings key Chrome reads
- * from `Settings.Global`. Verify it against your target Chrome version — Chrome
- * obfuscates aggressively and string constants shift between milestones.
+ * PLACEHOLDER / UNVERIFIED — the literal below (`"debug-app"`) is a guess, not a
+ * confirmed match. Note also that Chrome 135+ ships this capability natively
+ * (`chrome://flags/#enable-command-line-on-non-rooted-devices`), so on current
+ * Chrome this patch is largely redundant. See FEASIBILITY.md.
  */
 internal val commandLineDebugCheckFingerprint = fingerprint {
     accessFlags(AccessFlags.PRIVATE, AccessFlags.STATIC)

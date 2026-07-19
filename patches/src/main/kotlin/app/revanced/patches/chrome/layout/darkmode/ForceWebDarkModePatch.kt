@@ -7,10 +7,12 @@ import app.revanced.patches.chrome.Chrome
 import com.android.tools.smali.dexlib2.AccessFlags
 
 /**
- * Matches the method that reports whether "Darken websites" (web-contents dark
- * mode) is enabled for the current profile. Chrome gates this behind a settings
- * toggle that itself only appears when dark theme is active; forcing the check
- * to `true` applies dark rendering to every page regardless of that toggle.
+ * PLACEHOLDER / UNVERIFIED fingerprint — not confirmed against any real Chrome
+ * APK. Web-content darkening is largely a Blink (native) feature, so a Java-layer
+ * target of this shape may not even exist. See FEASIBILITY.md.
+ *
+ * Intended to match the method that reports whether "Darken websites"
+ * (web-contents dark mode) is enabled for the current profile.
  */
 internal val webContentsDarkModeEnabledFingerprint = fingerprint {
     accessFlags(AccessFlags.PUBLIC, AccessFlags.STATIC)
